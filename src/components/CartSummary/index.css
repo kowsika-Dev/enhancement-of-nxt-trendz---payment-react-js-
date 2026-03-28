@@ -1,0 +1,15 @@
+/* Write your CSS here */
+.total-order-container {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: row;
+}
+
+.checkput-button {
+  background-color: blue;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  text-align: center;
+  margin-top: 10px;
+}
