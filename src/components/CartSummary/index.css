@@ -5,11 +5,82 @@
   flex-direction: row;
 }
 
-.checkput-button {
+.checkout-button {
   background-color: blue;
+  padding: 10px;
+  width: 20vw;
   color: #ffffff;
   border: none;
   outline: none;
   text-align: center;
   margin-top: 10px;
+}
+
+.total-order {
+  font-size: 25px;
+}
+
+.popup-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: none;
+  align-items: center;
+  cursor: pointer;
+}
+
+.popup-card {
+  width: 75%;
+  height: 90%;
+  background-color: #ffffff;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.close-btn {
+  background-color: transparent;
+  outline: none;
+  border-style: none;
+  align-self: flex-end;
+  font-size: 24px;
+  color: #1f91bf;
+}
+
+.payment-options-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-option {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.radio {
+  margin-right: 10px;
+}
+
+.confirm-order-button-container {
+  display: flex;
+  justify-content: flex-end;
+  align-self: flex-end;
+}
+
+.confirm-button {
+  padding: 5px;
+  background-color: blue;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-top: 10px;
+}
+
+.success-message {
+  font-size: 15px;
+  color: green;
 }

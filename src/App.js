@@ -108,6 +108,7 @@ class App extends Component {
             path="/products/:id"
             component={ProductItemDetails}
           />
+
           <ProtectedRoute exact path="/cart" component={Cart} />
           <Route path="/not-found" component={NotFound} />
           <Redirect to="not-found" />
